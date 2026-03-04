@@ -1,0 +1,318 @@
+/* === Base — KvantumDark palette === */
+QMainWindow, QDialog {
+    background-color: #2d2d2d;
+    color: #d3dae3;
+}
+
+QWidget {
+    background-color: #2d2d2d;
+    color: #d3dae3;
+    font-family: "Noto Sans", "Segoe UI", sans-serif;
+    font-size: 13px;
+}
+
+/* === Sidebar === */
+#sidebar {
+    background-color: #232323;
+    border-right: 1px solid #3c3c3c;
+}
+
+#lblAppTitle {
+    font-size: 18px;
+    font-weight: bold;
+    color: #5294e2;
+    padding: 8px 0;
+}
+
+#lblNodeId {
+    font-size: 11px;
+    color: #808080;
+}
+
+/* Sidebar nav buttons */
+#sidebar QPushButton {
+    background-color: transparent;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 12px;
+    text-align: left;
+    color: #bcc3cd;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+#sidebar QPushButton:hover {
+    background-color: #383838;
+    color: #d3dae3;
+}
+
+#sidebar QPushButton:checked {
+    background-color: #3d3d3d;
+    color: #5294e2;
+    font-weight: bold;
+}
+
+/* Service toggle in sidebar */
+#btnToggleService {
+    background-color: #333333;
+    border-radius: 6px;
+    padding: 8px;
+    color: #d3dae3;
+}
+
+#btnToggleService:hover {
+    background-color: #3c3c3c;
+}
+
+#lblServiceStatus {
+    font-size: 11px;
+    padding: 4px;
+}
+
+/* === Page titles === */
+#lblNetworksTitle, #lblPeersTitle {
+    font-size: 20px;
+    font-weight: bold;
+    color: #d3dae3;
+}
+
+/* === Buttons (content area) === */
+QPushButton {
+    background-color: #333333;
+    border: 1px solid #444444;
+    border-radius: 6px;
+    padding: 6px 16px;
+    color: #d3dae3;
+    min-height: 28px;
+}
+
+QPushButton:hover {
+    background-color: #3c3c3c;
+    border-color: #505050;
+}
+
+QPushButton:pressed {
+    background-color: #484848;
+}
+
+#btnJoinNetwork {
+    background-color: #5294e2;
+    color: #ffffff;
+    border: none;
+    font-weight: bold;
+}
+
+#btnJoinNetwork:hover {
+    background-color: #4a86cb;
+}
+
+#btnLeave {
+    background-color: transparent;
+    border: 1px solid #cc575d;
+    color: #cc575d;
+}
+
+#btnLeave:hover {
+    background-color: #cc575d;
+    color: #ffffff;
+}
+
+/* === Tables === */
+QTableWidget {
+    background-color: #272727;
+    alternate-background-color: #2d2d2d;
+    border: 1px solid #3c3c3c;
+    border-radius: 8px;
+    gridline-color: transparent;
+    selection-background-color: #3d3d3d;
+    selection-color: #d3dae3;
+    outline: none;
+}
+
+QTableWidget::item {
+    padding: 6px 8px;
+    border: none;
+}
+
+QTableWidget::item:selected {
+    background-color: #3d3d3d;
+}
+
+QHeaderView::section {
+    background-color: #272727;
+    color: #808080;
+    border: none;
+    border-bottom: 2px solid #3c3c3c;
+    padding: 8px;
+    font-weight: bold;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+QHeaderView::section:first {
+    border-top-left-radius: 8px;
+}
+
+QHeaderView::section:last {
+    border-top-right-radius: 8px;
+}
+
+/* === Group boxes === */
+QGroupBox {
+    background-color: #272727;
+    border: 1px solid #3c3c3c;
+    border-radius: 8px;
+    margin-top: 12px;
+    padding-top: 24px;
+    font-weight: bold;
+    color: #a0a0a0;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    padding: 0 6px;
+    color: #5294e2;
+}
+
+/* === Input fields === */
+QLineEdit {
+    background-color: #272727;
+    border: 1px solid #444444;
+    border-radius: 6px;
+    padding: 8px 12px;
+    color: #d3dae3;
+    selection-background-color: #5294e2;
+    selection-color: #ffffff;
+}
+
+QLineEdit:focus {
+    border-color: #5294e2;
+}
+
+/* === List widgets === */
+QListWidget {
+    background-color: #272727;
+    border: 1px solid #3c3c3c;
+    border-radius: 6px;
+    color: #d3dae3;
+    outline: none;
+}
+
+QListWidget::item {
+    padding: 6px 8px;
+    border-radius: 4px;
+}
+
+QListWidget::item:selected {
+    background-color: #3d3d3d;
+}
+
+QListWidget::item:hover {
+    background-color: #383838;
+}
+
+/* === Checkboxes === */
+QCheckBox {
+    spacing: 8px;
+    color: #d3dae3;
+}
+
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    border: 2px solid #444444;
+    background-color: #272727;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #5294e2;
+    border-color: #5294e2;
+}
+
+QCheckBox::indicator:hover {
+    border-color: #5294e2;
+}
+
+/* === Scrollbars === */
+QScrollBar:vertical {
+    background-color: transparent;
+    width: 8px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #444444;
+    border-radius: 4px;
+    min-height: 30px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #505050;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical,
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: none;
+    height: 0;
+}
+
+QScrollBar:horizontal {
+    background-color: transparent;
+    height: 8px;
+    margin: 0;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #444444;
+    border-radius: 4px;
+    min-width: 30px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #505050;
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal,
+QScrollBar::add-page:horizontal, QScrollBar::sub-page:horizontal {
+    background: none;
+    width: 0;
+}
+
+/* === Status bar === */
+QStatusBar {
+    background-color: #232323;
+    color: #808080;
+    border-top: 1px solid #3c3c3c;
+}
+
+/* === Message boxes === */
+QMessageBox {
+    background-color: #2d2d2d;
+}
+
+QMessageBox QLabel {
+    color: #d3dae3;
+}
+
+/* === Labels === */
+QLabel {
+    background-color: transparent;
+}
+
+/* === About page === */
+#lblAboutAppName {
+    font-size: 28px;
+    color: #5294e2;
+}
+
+#lblAboutVersion {
+    font-size: 14px;
+    color: #808080;
+}
+
+#lblAboutDesc {
+    font-size: 14px;
+    color: #a0a0a0;
+}

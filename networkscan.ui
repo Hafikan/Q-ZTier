@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>NetworkScan</class>
+ <widget class="QDialog" name="NetworkScan">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>560</width><height>480</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Network Scan</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QGroupBox" name="groupSettings">
+     <property name="title"><string>Scan Settings</string></property>
+     <layout class="QHBoxLayout" name="settingsLayout">
+      <item><widget class="QLabel" name="lblSubnetLabel"><property name="text"><string>Subnet:</string></property></widget></item>
+      <item><widget class="QLabel" name="lblSubnet"><property name="text"><string>-</string></property><property name="sizePolicy"><sizepolicy hsizetype="Expanding" vsizetype="Preferred"/></property></widget></item>
+      <item><widget class="QPushButton" name="btnScan"><property name="text"><string>Scan</string></property></widget></item>
+      <item><widget class="QPushButton" name="btnStop"><property name="text"><string>Stop</string></property><property name="enabled"><bool>false</bool></property></widget></item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="groupResults">
+     <property name="title"><string>Results</string></property>
+     <layout class="QVBoxLayout" name="resultsLayout">
+      <item><widget class="QLabel" name="lblStatus"><property name="text"><string>Ready</string></property></widget></item>
+      <item><widget class="QProgressBar" name="progressBar"><property name="value"><number>0</number></property></widget></item>
+      <item>
+       <widget class="QTableWidget" name="resultsTable">
+        <property name="columnCount"><number>3</number></property>
+        <property name="rowCount"><number>0</number></property>
+        <property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property>
+        <property name="editTriggers"><set>QAbstractItemView::NoEditTriggers</set></property>
+        <property name="alternatingRowColors"><bool>true</bool></property>
+        <property name="sortingEnabled"><bool>true</bool></property>
+        <column><property name="text"><string>IP</string></property></column>
+        <column><property name="text"><string>Status</string></property></column>
+        <column><property name="text"><string>Hostname</string></property></column>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="btnLayout">
+     <item><spacer><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer></item>
+     <item><widget class="QPushButton" name="btnClose"><property name="text"><string>Close</string></property></widget></item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

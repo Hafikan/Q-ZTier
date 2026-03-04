@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PeersWindow</class>
+ <widget class="QDialog" name="PeersWindow">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>650</width><height>450</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Peers</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QTableWidget" name="peersTable">
+     <property name="selectionMode"><enum>QAbstractItemView::SingleSelection</enum></property>
+     <property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property>
+     <property name="editTriggers"><set>QAbstractItemView::NoEditTriggers</set></property>
+     <property name="alternatingRowColors"><bool>true</bool></property>
+     <column><property name="text"><string>Address</string></property></column>
+     <column><property name="text"><string>Version</string></property></column>
+     <column><property name="text"><string>Role</string></property></column>
+     <column><property name="text"><string>Latency (ms)</string></property></column>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="groupPaths">
+     <property name="title"><string>Paths (double-click a peer)</string></property>
+     <layout class="QVBoxLayout">
+      <item><widget class="QListWidget" name="pathsList"/></item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout">
+     <item><widget class="QPushButton" name="btnRefresh"><property name="text"><string>Refresh</string></property></widget></item>
+     <item><spacer><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer></item>
+     <item><widget class="QPushButton" name="btnClose"><property name="text"><string>Close</string></property></widget></item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

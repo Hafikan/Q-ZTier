@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>JoinNetwork</class>
+ <widget class="QDialog" name="JoinNetwork">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>400</width><height>350</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Join Network</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QLabel" name="lblTitle">
+     <property name="text"><string>Enter Network ID (16 hex characters):</string></property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="inputLayout">
+     <item>
+      <widget class="QLineEdit" name="editNetworkId">
+       <property name="maxLength"><number>16</number></property>
+       <property name="placeholderText"><string>e.g. 8056c2e21c000001</string></property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnJoin">
+       <property name="text"><string>Join</string></property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QLabel" name="lblHistory">
+     <property name="text"><string>Network History:</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QListWidget" name="historyList"/>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="historyBtnLayout">
+     <item>
+      <widget class="QPushButton" name="btnJoinSelected">
+       <property name="text"><string>Join Selected</string></property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnRemoveHistory">
+       <property name="text"><string>Remove</string></property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="hSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnClose">
+       <property name="text"><string>Close</string></property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
